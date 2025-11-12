@@ -14,13 +14,6 @@
 
 ---
 
-## Screenshots
-
-*(You can replace these with actual game screenshots after running the app)*
-
-![Placeholder](assets/placeholder.png)
-
----
 
 ## Getting Started
 
